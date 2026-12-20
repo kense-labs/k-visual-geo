@@ -1,6 +1,6 @@
 # k-visual-geo
 
-K1377 · 地图数据图层 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1377 · 地图数据图层 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 等距圆柱（Equirectangular）地理经纬度投影器，严格校验经度 [-180,180] 与纬度 [-90,90] 并投影至地图画布像素。
 
@@ -11,7 +11,7 @@ K1377 · 地图数据图层 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import visual_geo;`：
 
 ```sh
-k add kense-labs/k-visual-geo --version "^0.1.0"
+k add kense-labs/k-visual-geo --version "^0.1.1"
 k lock
 k audit
 ```
