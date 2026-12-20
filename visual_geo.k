@@ -1,7 +1,7 @@
 namespace visual_geo;
 
 import std;
-import .internal.core;
+import .internal.visual_geo_core;
 
 struct GeoPixel {
     ok: bool = false,
@@ -21,7 +21,7 @@ fn project_points(lon_deg: i64, lat_deg: i64, map_w: i64, map_h: i64) -> GeoPixe
     if map_w <= 0 || map_h <= 0 {
         return GeoPixel { ok: false, rc: 1, .. };
     }
-    if !core::valid_lon_lat(lon_deg, lat_deg) {
+    if !visual_geo_core::valid_lon_lat(lon_deg, lat_deg) {
         return GeoPixel { ok: false, rc: 2, .. };
     }
     let px = ((lon_deg + 180) * map_w) / 360;
