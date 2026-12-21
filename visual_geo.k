@@ -10,14 +10,14 @@ struct GeoPixel {
     py: i64  = 0,
 }
 
-fn geo_diagnostic(rc: i64) -> const u8[:] {
+inline fn geo_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_map_dimensions"; }
     if rc == 2 { return "coordinates_out_of_wgs84_range"; }
     return "unknown_error";
 }
 
-fn project_points(lon_deg: i64, lat_deg: i64, map_w: i64, map_h: i64) -> GeoPixel {
+inline fn project_points(lon_deg: i64, lat_deg: i64, map_w: i64, map_h: i64) -> GeoPixel {
     if map_w <= 0 || map_h <= 0 {
         return GeoPixel { ok: false, rc: 1, .. };
     }
